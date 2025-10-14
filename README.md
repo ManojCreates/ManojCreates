@@ -10,7 +10,7 @@
 
 I’m **Manoj Priyashantha**, an **undergraduate IT student** passionate about **Java development, software engineering, and full-stack web applications**. This repository showcases my **projects, contributions, and coding journey**.
 
-**Total Commits: [Update manually if badge fails, e.g., 150+]**
+
 
 ---
 
