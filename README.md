@@ -10,15 +10,17 @@
 
 I’m **Manoj Priyashantha**, an **undergraduate IT student** passionate about **Java development, software engineering, and full-stack web applications**. This repository showcases my **projects, contributions, and coding journey**.
 
+**Total Commits: [Update manually if badge fails, e.g., 150+]**
+
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ManojCreates&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true&custom_title=GitHub%20Stats&show=reviews,discussions_started,discussions_answered,prs_merged" alt="GitHub Stats" style="max-width: 100%; margin: 10px;" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ManojCreates&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" style="max-width: 100%; margin: 10px;" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ManojCreates&layout=compact&langs_count=6&theme=dracula&hide_border=true&custom_title=Top%20Languages" alt="Top Languages" style="max-width: 100%; margin: 10px;" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ManojCreates&layout=compact&langs_count=6&theme=dracula&hide_border=true" alt="Top Languages" style="max-width: 100%; margin: 10px;" />
 </p>
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ManojCreates&theme=dracula&hide_border=true&date_format=M%20j%5B,%20Y%5D" alt="GitHub Streak" style="max-width: 100%; margin: 10px;" />
@@ -48,7 +50,7 @@ I’m **Manoj Priyashantha**, an **undergraduate IT student** passionate about *
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="40" alt="MySQL logo" />  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="40" alt="MongoDB2 logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="40" alt="MongoDB logo" />
 </p>
 
 ### ⚙️ Tools & Frameworks
