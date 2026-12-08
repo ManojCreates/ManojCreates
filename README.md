@@ -18,11 +18,11 @@ I'm **Manoj Priyashantha**, an Information Technology undergraduate and aspiring
 
 - 🎓 Information Technology Undergraduate
 - 💻 Interested in Software Engineering and Full-Stack Development
-- ☕ Experienced with Java, Spring Boot, and REST API development
-- 🌐 Building modern web applications using the MERN stack
-- 🗄️ Working with MySQL and MongoDB databases
+- ☕ Java, Spring Boot, and REST API Development
+- 🌐 Building modern web applications using the MERN Stack
+- 🗄️ Working with MySQL and MongoDB
 - 🚀 Passionate about learning new technologies and solving real-world problems
-- 🤝 Open to collaboration, internships, and exciting opportunities
+- 🤝 Open to collaboration and exciting opportunities
 
 ---
 
@@ -43,7 +43,7 @@ I'm **Manoj Priyashantha**, an Information Technology undergraduate and aspiring
 ### ⚙️ Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,java" alt="Backend Technologies" />
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,express" alt="Backend Technologies" />
 </p>
 
 ### 🗄️ Databases
@@ -60,14 +60,16 @@ I'm **Manoj Priyashantha**, an Information Technology undergraduate and aspiring
 
 ---
 
-## 📌 Featured Projects
+## 💼 Featured Projects
 
 ### 🏦 KDH Loan Management System
+
 A full-stack loan management application designed to streamline loan operations, customer management, payment tracking, and financial activities.
 
 **Technologies:** React, Spring Boot, Java, MySQL
 
 ### 🚗 Yasuki Garage Management System
+
 A web-based garage management solution designed to manage vehicle services, customer information, and business operations.
 
 **Technologies:** React, TypeScript, Node.js, MySQL
@@ -77,12 +79,24 @@ A web-based garage management solution designed to manage vehicle services, cust
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ManojCreates&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManojCreates&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+  <img
+    height="180"
+    src="https://github-stats-extended.vercel.app/api?username=ManojCreates&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    alt="GitHub Statistics"
+  />
+  <img
+    height="180"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ManojCreates&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    alt="Most Used Languages"
+  />
 </p>
 
 <p align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=ManojCreates&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+  <img
+    width="90%"
+    src="https://streak-stats.demolab.com?user=ManojCreates&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
 </p>
 
 ---
@@ -90,7 +104,10 @@ A web-based garage management solution designed to manage vehicle services, cust
 ## 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ManojCreates/ManojCreates/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+  <img
+    src="https://raw.githubusercontent.com/ManojCreates/ManojCreates/output/github-contribution-grid-snake-dark.svg"
+    alt="GitHub Contribution Snake"
+  />
 </p>
 
 ---
