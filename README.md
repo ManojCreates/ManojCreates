@@ -2,7 +2,7 @@
 # 👋 Hi, I'm Manoj Priyashantha
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Engineer+%7C+Full-Stack+Developer;Java+%7C+Spring+Boot+%7C+MERN+Stack;Building+Scalable+Web+Applications;Turning+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Software+Engineer+%7C+Full-Stack+Developer;Java+%7C+Spring+Boot+%7C+MERN+Stack;React+%7C+Next.js+%7C+TypeScript;Building+Modern+%26+Scalable+Applications;Turning+Ideas+Into+Reality+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -14,14 +14,17 @@
 
 ## 🚀 About Me
 
-I'm **Manoj Priyashantha**, an Information Technology undergraduate and aspiring Software Engineer passionate about designing, developing, and delivering modern software solutions.
+I'm **Manoj Priyashantha**, an Information Technology undergraduate and aspiring Software Engineer passionate about building modern, scalable, and user-friendly software solutions.
 
 - 🎓 Information Technology Undergraduate
 - 💻 Interested in Software Engineering and Full-Stack Development
 - ☕ Java, Spring Boot, and REST API Development
-- 🌐 Building modern web applications using the MERN Stack
-- 🗄️ Working with MySQL and MongoDB
-- 🚀 Passionate about learning new technologies and solving real-world problems
+- ⚛️ React, Next.js, and TypeScript Development
+- 🌐 MERN Stack Application Development
+- 🐍 Python Programming and Backend Development
+- 🗄️ Database Design and Management
+- ☁️ Interested in Cloud Computing and DevOps
+- 🚀 Always exploring new technologies and solving real-world problems
 - 🤝 Open to collaboration and exciting opportunities
 
 ---
@@ -31,31 +34,43 @@ I'm **Manoj Priyashantha**, an Information Technology undergraduate and aspiring
 ### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,cpp,js,ts" alt="Programming Languages" />
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts,cpp,php" alt="Programming Languages" />
 </p>
 
-### 🌐 Frontend Development
+### 🎨 Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,typescript,tailwind" alt="Frontend Technologies" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap,redux,vite" alt="Frontend Technologies" />
 </p>
 
-### ⚙️ Backend Development
+### ⚙️ Backend Development & Frameworks
 
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,express" alt="Backend Technologies" />
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,nestjs,fastapi,django" alt="Backend Technologies" />
 </p>
 
-### 🗄️ Databases
+### 🗄️ Databases & Data Management
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgresql" alt="Database Technologies" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,redis,firebase,supabase" alt="Database Technologies" />
 </p>
 
-### 🔧 Tools & Platforms
+### 🔐 API & Authentication
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,idea,postman,linux" alt="Development Tools" />
+  <img src="https://skillicons.dev/icons?i=graphql,prisma,hibernate" alt="API and ORM Technologies" />
+</p>
+
+### ☁️ Cloud, DevOps & Deployment
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,vercel,netlify,linux,nginx" alt="Cloud and DevOps" />
+</p>
+
+### 🔧 Development Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,figma,bash,powershell" alt="Development Tools" />
 </p>
 
 ---
