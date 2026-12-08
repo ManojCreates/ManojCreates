@@ -1,34 +1,97 @@
-✨ Manoj Priyashantha ✨
-<p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&width=500&lines=Software+Engineer+%7C+Java+%7C+MERN+Stack;Tech+Enthusiast+%7C+Problem+Solver;Open+Source+Contributor;Passionate+about+Coding%21+%F0%9F%9A%80" alt="Typing SVG" /> </p>
+<div align="center">
 
-👋 Hi there!
-I’m Manoj Priyashantha, an undergraduate IT student passionate about Java development, software engineering, and full-stack web applications. This repository showcases my projects, contributions, and coding journey.
+# Manoj Priyashantha
 
-📊 GitHub Stats
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=ManojCreates&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" style="max-width: 100%; margin: 10px;" /> </p> <p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ManojCreates&layout=compact&langs_count=6&theme=dracula&hide_border=true" alt="Top Languages" style="max-width: 100%; margin: 10px;" /> </p> <p align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=ManojCreates&theme=dracula&hide_border=true&date_format=M%20j%5B,%20Y%5D" alt="GitHub Streak" style="max-width: 100%; margin: 10px;" /> </p>
+**Software Engineer · Java · MERN Stack**
 
-🛠️ Tech Stack
-🚀 Programming & Development
-<p> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="40" alt="Java logo" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40" alt="Python logo" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="40" alt="C++ logo" /> </p>
+Undergraduate IT student building reliable backends, clean full-stack apps, and open-source contributions.
 
-🌐 Web Development
-<p> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="40" alt="React logo" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js logo" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="40" alt="HTML logo" /> </p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manojpriyashantha)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ManojCreates)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:manojdulanjana7678@gmail.com)
 
-📂 Databases & Backend
-<p> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="40" alt="MySQL logo" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="40" alt="MongoDB logo" /> </p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=520&lines=Java+%7C+Spring+%7C+MERN;Building+things+that+ship;Open+source+%26+problem+solving" alt="Animated intro: Java, Spring, MERN; building things that ship" />
 
-⚙️ Tools & Frameworks
-<p> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" height="40" alt="Spring logo" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40" alt="Git logo" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="40" alt="Docker logo" /> </p>
+</div>
 
-🔥 Fun GIF
-<p align="center"> <img height="200" src="https://i.imgflip.com/65efzo.gif" alt="Funny coding GIF" /> </p>
+---
 
-📫 Connect with Me
-<p align="center"> <a href="https://www.linkedin.com/in/manojpriyashantha"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="https://github.com/ManojCreates"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> </a> <a href="mailto:manojdulanjana7678@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /> </a> </p>
+## About
+
+I am **Manoj Priyashantha** — an undergraduate IT student focused on **Java**, **software engineering**, and **full-stack web development**. I care about clear architecture, readable code, and shipping features people can actually use.
+
+**Right now I am focused on**
+- Backend systems with **Java** and **Spring**
+- Full-stack applications with the **MERN** stack
+- Strong fundamentals: data structures, APIs, and clean design
+
+---
+
+## GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ManojCreates&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&cache_seconds=86400" alt="GitHub stats for ManojCreates" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ManojCreates&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Top languages for ManojCreates" />
+</div>
+
+---
+
+## Tech Stack
+
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | Java · Python · C++ |
+| **Web** | React · Node.js · HTML5 · CSS3 · JavaScript |
+| **Backend** | Spring · REST APIs · Express |
+| **Databases** | MySQL · MongoDB |
+| **Tools** | Git · Docker · Linux |
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="36" alt="Java" title="Java" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" height="36" alt="Spring" title="Spring" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="36" alt="React" title="React" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="36" alt="Node.js" title="Node.js" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="36" alt="MongoDB" title="MongoDB" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="36" alt="MySQL" title="MySQL" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="36" alt="Python" title="Python" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="36" alt="Docker" title="Docker" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="36" alt="Git" title="Git" />
+</p>
+
+---
+
+## Highlighted Skills
+
+- Designing and implementing **REST APIs**
+- Building **full-stack** features from UI to database
+- Working with **relational and document** databases
+- Using **Git** for collaboration and clean commit history
+- Containerizing apps with **Docker**
+
+---
+
+## Open To
+
+- Collaborations on **Java / Spring** or **MERN** projects
+- Meaningful **open-source** contributions
+- Internships and junior software engineering opportunities
+
+---
+
+## Connect
+
+<div align="center">
+
+[LinkedIn](https://www.linkedin.com/in/manojpriyashantha) · [GitHub](https://github.com/ManojCreates) · [Email](mailto:manojdulanjana7678@gmail.com)
+
+**Let’s build something useful.**
+
+</div>
